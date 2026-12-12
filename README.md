@@ -1,3 +1,5 @@
+<img width="1152" height="862" alt="Gemini_Generated_Image_ksdotbksdotbksdo" src="https://github.com/user-attachments/assets/22156a68-c7ef-4957-adf3-33051462ffa5" />
+
 # Friday Night Funkin' — Paper Edition
 
 The full Friday Night Funkin' game redrawn as black ink on white paper. No colors, just white and black.
