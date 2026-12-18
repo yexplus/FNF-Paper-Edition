@@ -6,8 +6,8 @@ the full friday night funkin' game redrawn as black ink on white paper. no color
 
 ## download
 
-- [windows pc zip (v1.2)](https://github.com/yexplus/FNF-Paper-Edition/releases/download/v1.2/FNF-Paper-v1.2-Windows.zip), unzip and run `Funkin.exe`. includes vs. hex and vs. whitty, and you can play as hex or whitty and battle bf too.
-- [android apk (v1.2)](https://github.com/yexplus/FNF-Paper-Edition/releases/download/v1.2/FNF-Paper-v1.2-Android.apk), 64-bit android, android 9 or newer. includes vs. hex and vs. whitty. install the apk (you may need to allow installs from your browser/files app).
+- [windows pc zip (v1.2.0)](https://github.com/yexplus/FNF-Paper-Edition/releases/download/v1.2/FNF-Paper-v1.2-Windows.zip), unzip and run `Funkin.exe`. includes vs. hex and vs. whitty, and you can play as hex or whitty and battle bf too.
+- [android apk (v1.2.0)](https://github.com/yexplus/FNF-Paper-Edition/releases/download/v1.2/FNF-Paper-v1.2-Android.apk), 64-bit android, android 9 or newer. includes vs. hex and vs. whitty. install the apk (you may need to allow installs from your browser/files app).
 
 all versions: [releases](https://github.com/yexplus/FNF-Paper-Edition/releases)
 
